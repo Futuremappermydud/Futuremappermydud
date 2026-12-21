@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2182 Commits
+                            2185 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -127,7 +127,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                             </svg>
-                            Starred 496 repositories
+                            Starred 497 repositories
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="201.67583005853913" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="201.67583005853913" y="0" width="146.78839953795998" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="348.4642295964991" y="0" width="43.7519942818022" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="392.2162238783013" y="0" width="25.401796889372775" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="417.61802076767407" y="0" width="20.03769908888842" height="8" fill="#6E4C13"/>
-                    <rect mask="url(#languages-bar)" x="437.65571985656254" y="0" width="11.6411468967618" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="449.29686675332437" y="0" width="6.3991338257337" height="8" fill="#ff3e00"/>
-                    <rect mask="url(#languages-bar)" x="455.696000579058" y="0" width="4.303999420941994" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="201.82699664173848" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="201.82699664173848" y="0" width="146.81679172651718" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="348.6437883682557" y="0" width="43.68155899161037" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="392.32534735986604" y="0" width="25.360903143506636" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="417.6862505033727" y="0" width="20.00544087590247" height="8" fill="#6E4C13"/>
+                    <rect mask="url(#languages-bar)" x="437.69169137927514" y="0" width="11.622406092524216" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="449.3140974717994" y="0" width="6.388832013087427" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="455.70292948488685" y="0" width="4.297070515113224" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -318,7 +318,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~4.13
+                            Average per day at ~4.15
                         </div>
                     </section>
                 </div>
@@ -1247,10 +1247,10 @@
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.883720930232558 0,1.8837209302325582 z"/>
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8837209302325582 1.7,2.883720930232558 z"/>
                             </g>
-                            <g transform="translate(-6.8, 9.86046511627907)">
+                            <g transform="translate(-6.8, 9.813953488372093)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.13953488372093 0,1.1395348837209303 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1395348837209303 1.7,2.13953488372093 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.186046511627907 0,1.1860465116279069 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1860465116279069 1.7,2.186046511627907 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.906976744186046)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1269,10 +1269,10 @@
                                 <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.604651162790698 0,1.6046511627906976 z"/>
                                 <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6046511627906976 1.7,2.604651162790698 z"/>
                             </g>
-                            <g transform="translate(-1.7, 6.906976744186046)">
+                            <g transform="translate(-1.7, 6.813953488372093)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0930232558139537 0,1.0930232558139534 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0930232558139534 1.7,2.0930232558139537 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.186046511627907 0,1.1860465116279069 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1860465116279069 1.7,2.186046511627907 z"/>
                             </g>
                             <g transform="translate(-3.4, 8)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1312,7 +1312,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 21 Dec 2026, 03:16:36 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 21 Dec 2026, 13:31:17 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
